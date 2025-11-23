@@ -1,0 +1,238 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+} 
+
+body{
+    margin: 0;
+    font-family: 'Barlow', sans-serif;
+    color: hsl(213, 9%, 39%);
+    line-height: 1.6;
+
+}
+
+h1, .h2, .h3, .h4 {
+    font-family: 'Fraunces' serif;
+    font-weight: 900;
+    color:  hsl(212, 27%, 19%);
+}
+
+img{
+    width: 100%;
+    display: block;
+
+}
+
+.header{
+    background: url(images/desktop/image-header.jpg) center/cover no-repeat;
+    height: 100vh;
+    color: white;
+    position: relative;
+    text-align: center;
+}
+
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem;
+}
+
+.logo{
+    font-family: 'Barlow', sans-serif;
+    font-weight: 700;
+    font-size: 1.5rem;
+}
+
+.nav-links{
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+}
+
+.nav a{
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.contact-btn{
+    background: white;
+    color: #24303d !important;
+    padding: 0.7rem 1.5rem;
+    border-radius: 30px;
+    font-family: 'Fraunces', serify;
+    font-weight: 900;
+}
+
+.hero-title{
+    margin-top: 4rem;
+    font-size: 3.5rem;
+    letter-spacing: 9px;
+    text-transform: uppercase;
+}
+
+.arrow{
+    width: 35px;
+    position: absolute;
+    left: 50%;
+}
+
+.two-col{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+
+
+
+
+.text-block{
+    flex: 1;
+    padding: 6rem 4rem;
+    background: white;
+}
+
+.text-block h2{
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.text-block p{
+    max-width: 400px;
+    margin-bottom: 2rem;
+}
+
+.learn-link{
+    font-family: 'Fraunces', serify;
+    font-weight: 900;
+    text-decoration: none;
+    color: black;
+    border-bottom: 4px solid  hsl(51, 100%, 49%, 0.4);
+    padding-bottom: 5px;
+}
+
+.img-block{
+    width: 50%;
+}
+
+.two-col-img-text{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.img-text{
+    flex: 1;
+    position: relative;
+    text-align: center;
+}
+
+.overlay-text{
+    position: absolute;
+    bottom: 3rem;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80%;
+    color: hsl(167, 40%, 24%);
+
+}
+
+.graphic h3,
+.graphic p{
+ color: hsl(167, 40%, 24%);
+}
+
+.testimonial{
+    flex: 1;
+    padding: 1rem;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.testimonials h2{
+    font-size: 1.2rem;
+    letter-spacing: 5px;
+    margin-bottom: 4rem;
+    color:hsl(210, 4%, 67%) ;
+}
+
+.testimonial-grid{
+    display: flex;
+    gap: 2rem;
+    max-width: 1100px;
+    margin: auto;
+    flex-wrap: wrap;
+}
+
+.testimonials{
+    text-align: center;
+    padding: 4rem;
+    text-transform: uppercase;
+}
+
+.testimonial img{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+}
+
+.testimonial h4{
+    font-family: 'Fraunces';
+    margin-bottom: 0.3rem;
+}
+
+.testimonial span{
+    color: hsl(210, 4%, 57%) ;
+    font-size: 0.9rem;
+}
+
+.gallery{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.footer{
+    background: hsl(168, 44%, 70%);
+    text-align: center;
+    padding: 3rem 2rem;
+}
+
+.footer-logo{
+    font-size: 'Barlow';
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 2rem;
+    color: hsl(166, 38%, 24%);
+}
+
+.footer-links{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    margin-bottom: 2rem;
+    padding: 0;
+}
+
+.footer-links a{
+    text-decoration: none;
+    color:hsl(167, 40%, 24%);
+    font-weight: 600;
+}
+
+.socials{
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+.socials img{
+    width: 25px;
+}
+
+.attribution{
+    margin-top: 2rem;
+}
