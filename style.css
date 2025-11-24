@@ -236,3 +236,31 @@ img{
 .attribution{
     margin-top: 2rem;
 }
+
+@media (max-wpdth: 768px) {
+
+    .two-col,
+    .two-col.reverse,
+    .two-col-img-text {
+        flex-direction: column;
+    }
+
+    .text-block {
+        text-align: center;
+        padding: 4rem 2rem;
+    }
+
+    .testimonial-grid {
+        flex-direction: column;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero-title {
+        font-size: 2.2rem;
+        letter-spacing: 6px;
+    }
+    
+}
